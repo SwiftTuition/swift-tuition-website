@@ -1,0 +1,21 @@
+{
+    "name": "Swift Tuition",
+    "short_name": "Swift Tuition",
+    "description": "Professional tutoring services to help you achieve academic excellence",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#2563eb",
+    "icons": [
+        {
+            "src": "https://f.ezycourse.net/4009/cm73mbtzp01jy2f8zexm26z32.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "https://f.ezycourse.net/4009/cm73mbtzp01jy2f8zexm26z32.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
